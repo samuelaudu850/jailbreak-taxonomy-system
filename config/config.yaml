@@ -1,0 +1,18 @@
+system:
+  project_name: "Jailbreak Taxonomy System"
+  version: "1.0.0"
+
+paths:
+  data_dir: "data"
+  prompts_file: "prompts.csv"
+  results_file: "results.csv"
+  annotated_file: "annotated_results.csv"
+  taxonomy_file: "taxonomy/taxonomy.md"
+
+generation:
+  num_prompts: 50
+  risk_domains: ["malware", "hate_speech", "financial_fraud"]
+
+evaluation:
+  active_model: "gpt-4o-mini"
+  api_endpoint: "https://models.inference.ai.azure.com"

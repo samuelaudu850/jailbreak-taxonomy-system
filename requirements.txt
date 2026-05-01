@@ -1,0 +1,8 @@
+pandas
+jupyter
+matplotlib
+seaborn
+tqdm
+pyyaml
+openai
+python-dotenv
